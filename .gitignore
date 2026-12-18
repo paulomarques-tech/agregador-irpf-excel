@@ -1,0 +1,5 @@
+# arquivos temporários do Excel
+~$*.xlsx
+~$*.xlsm
+# cópias pessoais preenchidas (não publicar dados reais)
+*_preenchido.xlsx
